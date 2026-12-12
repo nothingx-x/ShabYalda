@@ -11,11 +11,11 @@
             <option value="$PROJECT_DIR$/core" />
             <option value="$PROJECT_DIR$/fabric-26.1.2" />
             <option value="$PROJECT_DIR$/fabric-26.3" />
+            <option value="$PROJECT_DIR$/neoforge-26.1.2" />
           </set>
         </option>
         <option name="resolveExternalAnnotations" value="true" />
       </GradleProjectSettings>
     </option>
-    <option name="offlineMode" value="true" />
   </component>
 </project>

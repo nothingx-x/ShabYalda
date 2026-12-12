@@ -52,7 +52,6 @@ public class YaldaItems implements ModInitializer {
         itemManager.initialize();
 
         LootTableEvents.MODIFY.register((key, tableBuilder, source, holder) -> {
-            // If the loot table is for a snow golem sheep, and it is not overridden by a user:
             if (source.isBuiltin() &&
                     EntityType.SNOW_GOLEM.getDefaultLootTable().orElseThrow().equals(key) ||
                     EntityType.ZOMBIE.getDefaultLootTable().orElseThrow().equals(key) ||

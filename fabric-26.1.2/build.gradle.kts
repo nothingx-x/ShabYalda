@@ -72,8 +72,8 @@ tasks.jar {
     from(project(":core").sourceSets.main.get().output) {
     }
 
-    from("LICENSE") {
-        rename { "${it}_$projectName" }
+    from("../LICENSE") {
+
     }
 }
 

@@ -13,3 +13,4 @@ pluginManagement {
 include("core")
 include("fabric-26.1.2")
 include("fabric-26.3")
+include("neoforge-26.1.2")

@@ -4,18 +4,20 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Fix fabric loader version">
-      <change afterPath="$PROJECT_DIR$/a" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/neoforge-26.1.2/gradle.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/neoforge-26.1.2/src/main/resources/yalda_items.mixins.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/neoforge-26.1.2/src/main/templates/META-INF/neoforge.mods.toml" afterDir="false" />
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Add neoforge 26.1.2">
+      <change afterPath="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/YaldaItemNeoforge.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/mechanic/ItemFinishUseMechanicNeoforge.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/mechanic/ItemUseMechanicNeoforge.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/yaldaitems/registry/ItemRegistry.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/jsonSchemas.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/jsonSchemas.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/build.gradle.kts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/assets/yalda-items/icon.png" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/icon.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/assets/yalda-items/items/anar.json" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/items/anar.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/assets/yalda-items/models/item/anar.json" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/models/item/anar.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/assets/yalda-items/textures/item/anar.png" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/textures/item/anar.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/neoforge-26.1.2/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/neoforge-26.1.2/build.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/neoforge-26.1.2/src/main/templates/META-INF/neoforge.mods.toml" beforeDir="false" afterPath="$PROJECT_DIR$/neoforge-26.1.2/src/main/templates/META-INF/neoforge.mods.toml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,37 +40,7 @@
         </task>
         <projects_view>
           <tree_state>
-            <expand>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="yalda-items" type="f1a62948:ProjectNode" />
-              </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="yalda-items" type="f1a62948:ProjectNode" />
-                <item name="neoforge-26.1.2" type="2d1252cf:ModuleNode" />
-              </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="yalda-items" type="f1a62948:ProjectNode" />
-                <item name="neoforge-26.1.2" type="2d1252cf:ModuleNode" />
-                <item name="Tasks" type="e4a08cd1:TasksNode" />
-              </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="yalda-items" type="f1a62948:ProjectNode" />
-                <item name="neoforge-26.1.2" type="2d1252cf:ModuleNode" />
-                <item name="Tasks" type="e4a08cd1:TasksNode" />
-                <item name="build" type="c8890929:TasksNode$1" />
-              </path>
-              <path>
-                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
-                <item name="yalda-items" type="f1a62948:ProjectNode" />
-                <item name="neoforge-26.1.2" type="2d1252cf:ModuleNode" />
-                <item name="Tasks" type="e4a08cd1:TasksNode" />
-                <item name="mod development/internal" type="c8890929:TasksNode$1" />
-              </path>
-            </expand>
+            <expand />
             <select />
           </tree_state>
         </projects_view>
@@ -125,11 +97,12 @@
     "RunOnceActivity.go.formatter.settings.were.checked": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "external.system.has.shared.sources": "true",
     "git-widget-placeholder": "master",
     "jdk.selected.JDK": "graalvm-ce-25",
     "jdk.selected.com.intellij.ui.dsl.builder.impl.RowImpl.sdk": "21",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/nothingx-x/IdeaProjects/YaldaItems/neoforge-26.1.2",
+    "last_opened_file_path": "/home/nothingx-x/IdeaProjects/YaldaItems/commons-26.1.2",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
@@ -154,13 +127,14 @@
       <recent name="xyz.nothing.yaldaitems.event" />
     </key>
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/commons-26.1.2" />
+      <recent name="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/yaldaitems" />
+      <recent name="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/yaldaitems/item" />
       <recent name="$PROJECT_DIR$/neoforge-26.1.2" />
       <recent name="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/assets/yalda-items/textures/item" />
-      <recent name="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/assets/yalda-items/textures" />
-      <recent name="$PROJECT_DIR$/fabric-26.1.2/src/main/resources" />
-      <recent name="$PROJECT_DIR$/fabric-26.3" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/commons-26.1.2/src/main" />
       <recent name="$PROJECT_DIR$/neoforge-26.1.2/src/main" />
       <recent name="$PROJECT_DIR$/neoforge-26.1.2/src/templates" />
       <recent name="$PROJECT_DIR$/neoforge-26.1.2/src/main/resources/META-INF" />
@@ -493,7 +467,9 @@
     <MESSAGE value="Add delegate constructor pattern and loottable to mobs" />
     <MESSAGE value="Add delegate constructor pattern and loottable to mobs" />
     <MESSAGE value="Fix fabric loader version" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fix fabric loader version" />
+    <MESSAGE value="Add neoforge version 26.1.2" />
+    <MESSAGE value="Add neoforge version 26.1.2" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add neoforge version 26.1.2" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

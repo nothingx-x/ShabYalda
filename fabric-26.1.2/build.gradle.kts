@@ -24,6 +24,14 @@ loom {
     }
 }
 
+sourceSets {
+    main {
+        resources {
+            srcDir(rootProject.file("common-26.1.2/src/main/resources"))
+        }
+    }
+}
+
 fabricApi {
     configureDataGeneration {
         client = false

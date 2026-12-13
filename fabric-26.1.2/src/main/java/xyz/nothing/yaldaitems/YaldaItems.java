@@ -57,6 +57,7 @@ public class YaldaItems implements ModInitializer {
 
         YaldaComponents.initialize();
         itemManager.initialize();
+        YaldaBlocks.initialize();
 
         LootTableEvents.MODIFY.register((key, tableBuilder, source, holder) -> {
             if (source.isBuiltin() &&

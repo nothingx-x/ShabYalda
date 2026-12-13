@@ -32,8 +32,8 @@ public class YaldaItems {
 
         itemRegistry.register(new Anar().build());
 
-        YaldaComponents.initialize();
-        itemManager.initialize();
+//        YaldaComponents.initialize();
+//        itemManager.initialize();
     }
 
     @SubscribeEvent

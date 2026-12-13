@@ -4,14 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Add implementation for neoforge 26.1.2, separate resources into common-26.1.2">
-      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/mixin/BiomeTemperatureMixin.java" afterDir="false" />
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Make all bioms snowy">
+      <change afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/blockstates/anar_decoration.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/blockstates/kado_decoration.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/items/anar_decoration.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/items/kado_decoration.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/models/block/anar_decoration.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/models/block/kado_decoration.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/textures/block/anar_decoration.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/textures/block/kado_decoration.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaBlocks.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/gradle.properties" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/gradle.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/mixin/EntityAttackDamageMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/mixin/EntityAttackDamageMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/yalda-items.mixins.json" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/yalda-items.mixins.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/neoforge-26.1.2/gradle.properties" beforeDir="false" afterPath="$PROJECT_DIR$/neoforge-26.1.2/gradle.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -102,7 +106,7 @@
     "jdk.selected.JDK": "graalvm-ce-25",
     "jdk.selected.com.intellij.ui.dsl.builder.impl.RowImpl.sdk": "21",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/nothingx-x/IdeaProjects/YaldaItems/common-26.1.2/src/main/resources/assets/yalda-items/blocks",
+    "last_opened_file_path": "/home/nothingx-x/IdeaProjects/YaldaItems/common-26.1.2/src/main/resources/assets/yalda-items/items",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
@@ -127,18 +131,18 @@
       <recent name="xyz.nothing.yaldaitems.event" />
     </key>
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/items" />
+      <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/blockstates" />
       <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/blocks" />
       <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/models/block" />
       <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/textures/block" />
-      <recent name="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/yaldaitems" />
-      <recent name="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/yaldaitems/item" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/textures/block" />
+      <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/models/block" />
       <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/items" />
       <recent name="$PROJECT_DIR$/commons-26.1.2/src/main" />
       <recent name="$PROJECT_DIR$/neoforge-26.1.2/src/main" />
-      <recent name="$PROJECT_DIR$/neoforge-26.1.2/src/templates" />
-      <recent name="$PROJECT_DIR$/neoforge-26.1.2/src/main/resources/META-INF" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="xyz.nothing.yaldaitems" />
@@ -472,7 +476,8 @@
     <MESSAGE value="Add neoforge version 26.1.2" />
     <MESSAGE value="Add neoforge version 26.1.2" />
     <MESSAGE value="Add implementation for neoforge 26.1.2, separate resources into common-26.1.2" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add implementation for neoforge 26.1.2, separate resources into common-26.1.2" />
+    <MESSAGE value="Make all bioms snowy" />
+    <option name="LAST_COMMIT_MESSAGE" value="Make all bioms snowy" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

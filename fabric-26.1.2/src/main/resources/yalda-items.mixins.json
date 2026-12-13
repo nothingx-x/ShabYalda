@@ -3,6 +3,7 @@
   "package": "xyz.nothing.yaldaitems.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
+    "BiomeTemperatureMixin",
     "EntityAttackDamageMixin",
     "ExampleMixin",
     "ItemFinishUsingMixin",

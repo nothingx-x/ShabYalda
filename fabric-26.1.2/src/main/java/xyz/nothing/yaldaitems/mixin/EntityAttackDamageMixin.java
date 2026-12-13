@@ -13,12 +13,12 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
 @Mixin(LivingEntity.class)
-public class EntityAttackDamageMixin {
+public abstract class EntityAttackDamageMixin {
     @ModifyVariable(
             method = "hurtServer",
             at = @At("HEAD"),
             argsOnly = true,
-            name = "damage")
+            index = 3)
     private float increaseDamage(float damage, ServerLevel level,
                                  DamageSource source) {
         LivingEntity self = (LivingEntity) (Object) this;

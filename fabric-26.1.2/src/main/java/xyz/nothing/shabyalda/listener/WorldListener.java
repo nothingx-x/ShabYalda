@@ -1,6 +1,7 @@
 package xyz.nothing.shabyalda.listener;
 
 
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
@@ -10,7 +11,7 @@ import net.minecraft.world.effect.MobEffects;
 import org.jspecify.annotations.NonNull;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import xyz.nothing.shabyalda.YaldaItems;
+import xyz.nothing.shabyalda.ShabYalda;
 
 import java.time.Duration;
 import java.util.Set;
@@ -19,8 +20,8 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicLong;
 
-public class WorldListener implements ServerTickEvents.EndTick {
-    private final static Logger LOGGER = LoggerFactory.getLogger(YaldaItems.MOD_ID);
+public class WorldListener implements ServerTickEvents.EndTick, ServerLifecycleEvents.ServerStopping {
+    private final static Logger LOGGER = LoggerFactory.getLogger(ShabYalda.MOD_ID);
 
     private final Duration worldCheckCooldown = Duration.ofSeconds(4);
     private final AtomicLong lastWorldCheck = new AtomicLong(System.currentTimeMillis());
@@ -72,17 +73,28 @@ public class WorldListener implements ServerTickEvents.EndTick {
             }
         } else {
             // remove effect if it is day
-            for (ServerPlayer player : server.getPlayerList().getPlayers()) {
-                if (nightSlowed.contains(player.getUUID())) {
-                    player.removeEffect(MobEffects.SLOWNESS);
-                    nightSlowed.remove(player.getUUID());
-                }
-            }
+            removeNightEffect(server, overworld);
+        }
+    }
 
-            if (overworld.getWeatherData().isRaining() && rainApplied.get()) {
-                overworld.getWeatherData().setRaining(false);
-                rainApplied.set(false);
+    @Override
+    public void onServerStopping(MinecraftServer server) {
+        ServerLevel overworld = server.overworld();
+
+        removeNightEffect(server, overworld);
+    }
+
+    private void removeNightEffect(MinecraftServer server, ServerLevel overworld) {
+        for (ServerPlayer player : server.getPlayerList().getPlayers()) {
+            if (nightSlowed.contains(player.getUUID())) {
+                player.removeEffect(MobEffects.SLOWNESS);
+                nightSlowed.remove(player.getUUID());
             }
+        }
+
+        if (overworld.getWeatherData().isRaining() && rainApplied.get()) {
+            overworld.getWeatherData().setRaining(false);
+            rainApplied.set(false);
         }
     }
 }

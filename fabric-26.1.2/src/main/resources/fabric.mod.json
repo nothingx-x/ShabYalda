@@ -16,7 +16,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"xyz.nothing.shabyalda.YaldaItems"
+          "xyz.nothing.shabyalda.ShabYalda"
+		],
+		"client": [
+			"xyz.nothing.shabyalda.ShabYaldaClient"
 		]
 	},
 	"mixins": [

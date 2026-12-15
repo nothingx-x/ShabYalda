@@ -13,23 +13,23 @@ import net.minecraft.world.item.Items;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import xyz.nothing.shabyalda.YaldaComponents;
-import xyz.nothing.shabyalda.YaldaItems;
+import xyz.nothing.shabyalda.ShabYalda;
 import xyz.nothing.shabyalda.core.ItemManager;
 import xyz.nothing.shabyalda.core.mechanic.Mechanic;
 import xyz.nothing.shabyalda.event.ItemFinishUsingCallback;
 import xyz.nothing.shabyalda.item.YaldaItemFabric;
-import xyz.nothing.shabyalda.registry.ItemRegistry;
+import xyz.nothing.shabyalda.registry.YaldaItemRegistry;
 
 public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
-    private static final Logger LOGGER = LoggerFactory.getLogger(YaldaItems.MOD_ID);
-    private final ItemRegistry itemRegistry;
+    private static final Logger LOGGER = LoggerFactory.getLogger(ShabYalda.MOD_ID);
+    private final YaldaItemRegistry yaldaItemRegistry;
 
-    public ItemManagerImpl(ItemRegistry itemRegistry) {
-        this.itemRegistry = itemRegistry;
+    public ItemManagerImpl(YaldaItemRegistry yaldaItemRegistry) {
+        this.yaldaItemRegistry = yaldaItemRegistry;
     }
 
     public void initialize() {
-        for (YaldaItemFabric item : itemRegistry.all()) {
+        for (YaldaItemFabric item : yaldaItemRegistry.all()) {
             LOGGER.info("Registering item: {}", item.getInternalName());
             item.setup();
             Item itemStack = item.createItem();
@@ -85,6 +85,6 @@ public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
         }
 
 
-        return itemRegistry.getItem(internalName);
+        return yaldaItemRegistry.getItem(internalName);
     }
 }

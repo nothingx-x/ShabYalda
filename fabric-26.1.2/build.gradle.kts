@@ -19,7 +19,7 @@ loom {
     mods {
         register("shab-yalda") {
             sourceSet(sourceSets.main.get())
-//            sourceSet(sourceSets.getByName("client"))
+            sourceSet(sourceSets.getByName("client"))
         }
     }
 }
@@ -29,12 +29,15 @@ sourceSets {
         resources {
             srcDir(rootProject.file("common-26.1.2/src/main/resources"))
         }
+        java {
+            srcDir(rootProject.file("common-26.1.2/src/main/java"))
+        }
     }
 }
 
 fabricApi {
     configureDataGeneration {
-        client = false
+        client = true
         modId = "shab-yalda"
     }
 }

@@ -7,7 +7,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import xyz.nothing.shabyalda.YaldaComponents;
-import xyz.nothing.shabyalda.YaldaItems;
+import xyz.nothing.shabyalda.ShabYalda;
 import xyz.nothing.shabyalda.core.YaldaItem;
 import xyz.nothing.shabyalda.core.mechanic.Mechanic;
 import xyz.nothing.shabyalda.item.mechanic.ItemFinishUseMechanicFabric;
@@ -29,7 +29,7 @@ public class YaldaItemFabricImpl implements YaldaItemFabric {
 
     public YaldaItemFabricImpl(String internalName) {
         this.internalName = internalName;
-        this.itemKey = ResourceKey.create(Registries.ITEM, YaldaItems.id(getInternalName()));
+        this.itemKey = ResourceKey.create(Registries.ITEM, ShabYalda.id(getInternalName()));
     }
 
     @Override

@@ -9,7 +9,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 public class YaldaComponents {
     public static DataComponentType<String> ITEM_INTERNAL_NAME = Registry.register(
             BuiltInRegistries.DATA_COMPONENT_TYPE,
-            YaldaItems.id("internal_name"),
+            ShabYalda.id("internal_name"),
             DataComponentType.<String>builder().persistent(Codec.STRING).build()
     );
 

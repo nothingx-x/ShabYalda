@@ -5,12 +5,12 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import xyz.nothing.shabyalda.YaldaItems;
+import xyz.nothing.shabyalda.ShabYalda;
 import xyz.nothing.shabyalda.core.Priority;
 import xyz.nothing.shabyalda.item.mechanic.ItemUseMechanicFabric;
 
 public class AnarUseMechanic implements ItemUseMechanicFabric {
-    private static final Logger LOGGER = LoggerFactory.getLogger(YaldaItems.MOD_ID);
+    private static final Logger LOGGER = LoggerFactory.getLogger(ShabYalda.MOD_ID);
 
     @Override
     public Priority getPriority() {

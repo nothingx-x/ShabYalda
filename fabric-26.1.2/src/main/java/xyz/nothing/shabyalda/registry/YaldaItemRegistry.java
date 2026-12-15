@@ -8,7 +8,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 
-public class ItemRegistry {
+public class YaldaItemRegistry {
     private final Map<String, YaldaItemFabric> items = new ConcurrentHashMap<>();
 
     public YaldaItemFabric getItem(String name) {

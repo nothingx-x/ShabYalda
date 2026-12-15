@@ -2,6 +2,7 @@ package xyz.nothing.shabyalda;
 
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.entity.event.v1.ServerPlayerEvents;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -18,30 +19,31 @@ import xyz.nothing.shabyalda.item.builtin.anar.Anar;
 import xyz.nothing.shabyalda.listener.GreetingListener;
 import xyz.nothing.shabyalda.listener.WorldListener;
 import xyz.nothing.shabyalda.manager.ItemManagerImpl;
-import xyz.nothing.shabyalda.registry.ItemRegistry;
+import xyz.nothing.shabyalda.registry.YaldaItemRegistry;
 
 import java.util.Random;
 import java.util.Set;
 
-public class YaldaItems implements ModInitializer {
-    public static final String MOD_ID = "yalda-items";
+public class ShabYalda implements ModInitializer {
+    public static final String MOD_ID = "shab-yalda";
 
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     private final Random random = new Random();
-    private ItemRegistry itemRegistry;
+    private YaldaItemRegistry yaldaItemRegistry;
 
     @Override
     public void onInitialize() {
+
         // This code runs as soon as Minecraft is in a mod-load-ready state.
         // However, some things (like resources) may still be uninitialized.
         // Proceed with mild caution.
 
         LOGGER.info("Hello Yalda Items!");
-        itemRegistry = new ItemRegistry();
-        ItemManagerImpl itemManager = new ItemManagerImpl(itemRegistry);
+        yaldaItemRegistry = new YaldaItemRegistry();
+        ItemManagerImpl itemManager = new ItemManagerImpl(yaldaItemRegistry);
 
-        itemRegistry.register(new Anar().build());
+        yaldaItemRegistry.register(new Anar().build());
 
         YaldaComponents.initialize();
         itemManager.initialize();
@@ -61,7 +63,10 @@ public class YaldaItems implements ModInitializer {
             }
         });
 
-        ServerTickEvents.END_SERVER_TICK.register(new WorldListener());
+        WorldListener worldListener = new WorldListener();
+        ServerTickEvents.END_SERVER_TICK.register(worldListener);
+        ServerLifecycleEvents.SERVER_STOPPING.register(worldListener);
+        
         ServerPlayerEvents.JOIN.register(new GreetingListener());
     }
 
@@ -71,7 +76,7 @@ public class YaldaItems implements ModInitializer {
 
     private Item getRandomItem() {
         int i = 0;
-        Set<YaldaItemFabric> all = itemRegistry.all();
+        Set<YaldaItemFabric> all = yaldaItemRegistry.all();
         int r = random.nextInt(all.size());
         for (YaldaItemFabric item : all) {
             if (i == r) {

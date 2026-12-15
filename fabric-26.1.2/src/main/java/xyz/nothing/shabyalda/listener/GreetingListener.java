@@ -9,11 +9,11 @@ import net.minecraft.server.level.ServerPlayer;
 import org.jspecify.annotations.NonNull;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import xyz.nothing.shabyalda.YaldaItems;
+import xyz.nothing.shabyalda.ShabYalda;
 import xyz.nothing.shabyalda.data.YaldaWorldData;
 
 public class GreetingListener implements ServerPlayerEvents.Join {
-    private final static Logger LOGGER = LoggerFactory.getLogger(YaldaItems.MOD_ID);
+    private final static Logger LOGGER = LoggerFactory.getLogger(ShabYalda.MOD_ID);
 
     @Override
     public void onJoin(@NonNull ServerPlayer player) {

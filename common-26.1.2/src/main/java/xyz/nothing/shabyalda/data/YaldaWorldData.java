@@ -6,7 +6,7 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.world.level.saveddata.SavedData;
 import net.minecraft.world.level.saveddata.SavedDataType;
-import xyz.nothing.shabyalda.YaldaItems;
+import xyz.nothing.shabyalda.ShabYalda;
 
 public class YaldaWorldData extends SavedData {
     private boolean greeted = false;
@@ -22,7 +22,7 @@ public class YaldaWorldData extends SavedData {
     );
 
     public static final SavedDataType<YaldaWorldData> TYPE = new SavedDataType<>(
-            YaldaItems.id("yaldaworld_data"), // File name: yaldaworld_data.dat
+            ShabYalda.id("yaldaworld_data"), // File name: yaldaworld_data.dat
             YaldaWorldData::new, // Supplier for a new instance if none exists
             CODEC,               // The Codec from above
             null                 // DataFixer, not needed here

@@ -37,11 +37,11 @@ public class YaldaBlocks {
     }
 
     private static ResourceKey<Block> keyOfBlock(String name) {
-        return ResourceKey.create(Registries.BLOCK, YaldaItems.id(name));
+        return ResourceKey.create(Registries.BLOCK, ShabYalda.id(name));
     }
 
     private static ResourceKey<Item> keyOfItem(String name) {
-        return ResourceKey.create(Registries.ITEM, YaldaItems.id(name));
+        return ResourceKey.create(Registries.ITEM, ShabYalda.id(name));
     }
 
     public static void initialize() {

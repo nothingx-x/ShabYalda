@@ -11,10 +11,14 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+/**
+ * Increases damage of snowball projectile, which was shot by snowgolem
+ * this only targets players
+ */
 @Mixin(Snowball.class)
 public class SnowballDamageMixin {
     @Inject(method = "onHitEntity", at = @At("HEAD"))
-    private void onHitEntity(EntityHitResult hitResult, CallbackInfo ci) {
+    private void shabYalda$onHitEntity(EntityHitResult hitResult, CallbackInfo ci) {
         Snowball self = (Snowball) (Object) this;
         Entity owner = self.getOwner();
 

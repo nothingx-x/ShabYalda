@@ -14,10 +14,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class SnowGolemAggressionMixin{
 
     @Inject(method = "registerGoals", at = @At("TAIL"))
-    private void yaldaItems$makeHostileToPlayers(CallbackInfo ci) {
+    private void shabYalda$makeHostileToPlayers(CallbackInfo ci) {
         SnowGolem self = (SnowGolem) (Object) this;
 
-        GoalSelector targetSelector = ((MobTargetSelectorAccessor) self).yaldaItems$getTargetSelector();
+        GoalSelector targetSelector = ((MobTargetSelectorAccessor) self).shabYalda$getTargetSelector();
         targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(
                 self,
                 Player.class,

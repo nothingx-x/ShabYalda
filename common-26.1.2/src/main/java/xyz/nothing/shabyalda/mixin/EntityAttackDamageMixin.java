@@ -17,7 +17,7 @@ public abstract class EntityAttackDamageMixin {
             at = @At("HEAD"),
             argsOnly = true,
             index = 3)
-    private float increaseDamage(float damage, ServerLevel level,
+    private float shabYalda$increaseDamage(float damage, ServerLevel level,
                                  DamageSource source) {
         LivingEntity self = (LivingEntity) (Object) this;
         if (!(self instanceof Player)) {

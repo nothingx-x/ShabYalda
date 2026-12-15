@@ -7,10 +7,12 @@
     "EntityAttackDamageMixin",
     "ExampleMixin",
     "ItemFinishUsingMixin",
-    "MobSpawnMixin",
+    "MobConversionMixin",
     "MobTargetSelectorAccessor",
     "SnowballDamageMixin",
-    "SnowGolemAggressionMixin"
+    "SnowGolemAggressionMixin",
+    "SnowGolemMobCapMixin",
+    "WorldRegionMixin"
   ],
   "injectors": {
     "defaultRequire": 1

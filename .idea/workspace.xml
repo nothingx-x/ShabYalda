@@ -4,12 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Fix GreetedPayload from server to client">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/YaldaItemFabricImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/YaldaItemFabricImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/anar/Anar.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/anar/Anar.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/anar/AnarUseMechanic.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/anar/AnarEatMechanic.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/manager/ItemManagerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/manager/ItemManagerImpl.java" afterDir="false" />
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Implement AnarEatMechanic and fix ItemFinishUsingMechanic calling">
+      <change beforePath="$PROJECT_DIR$/neoforge-26.1.2/src/main/java/xyz/nothing/shabyalda/data/YaldaWorldData.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -455,8 +451,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Add ItemUseMechanic, Mechanic Context, add greeting, add core package as dependency" />
-    <MESSAGE value="Add ItemUseMechanic, Mechanic Context, add greeting, add core package as dependency" />
     <MESSAGE value="Add new mixin for game modification, Add yalda item impl, Add item registry. Add item manager implementation" />
     <MESSAGE value="Add new mixin for game modification, Add yalda item impl" />
     <MESSAGE value="Add new mixin for game modification, Add yalda item impl, Add item registry. Add item manager implementation" />
@@ -480,7 +474,9 @@
     <MESSAGE value="Implement Server 2 Client custom packet and fix multiline text" />
     <MESSAGE value="Implement Server 2 Client custom packet and fix multiline text" />
     <MESSAGE value="Fix GreetedPayload from server to client" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fix GreetedPayload from server to client" />
+    <MESSAGE value="Implement AnarEatMechanic and fix ItemFinishUsingMechanic not being called" />
+    <MESSAGE value="Implement AnarEatMechanic and fix ItemFinishUsingMechanic calling" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement AnarEatMechanic and fix ItemFinishUsingMechanic calling" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

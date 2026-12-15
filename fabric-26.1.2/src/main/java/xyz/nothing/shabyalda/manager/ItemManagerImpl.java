@@ -44,7 +44,7 @@ public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
                 return InteractionResult.PASS;
             }
 
-            ItemStack itemStack = player.getActiveItem();
+            ItemStack itemStack = player.getItemInHand(hand);
             if (itemStack == null || itemStack.is(Items.AIR)) {
                 return InteractionResult.PASS;
             }
@@ -83,7 +83,6 @@ public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
         if (internalName == null) {
             return null;
         }
-
 
         return yaldaItemRegistry.getItem(internalName);
     }

@@ -15,7 +15,7 @@ public class Anar implements Builder<YaldaItemFabric> {
     public YaldaItemFabric build() {
         YaldaItemFabric item = new YaldaItemFabricImpl("anar");
         item.setDisplayName("§cAnar");
-        item.addMechanic(new AnarUseMechanic());
+        item.addMechanic(new AnarEatMechanic());
         item.setDelegateConstructor(existing -> {
             Item.Properties properties = new Item.Properties();
 

@@ -25,6 +25,7 @@ public class YaldaItemFabricImpl implements YaldaItemFabric {
     protected ResourceKey<Item> itemKey;
     protected List<Mechanic> mechanics = new ArrayList<>();
     protected List<ItemUseMechanicFabric> itemUseMechanicFabrics = new ArrayList<>();
+    protected List<ItemFinishUseMechanicFabric> itemFinishUseMechanics = new ArrayList<>();
     protected Function<YaldaItem<Item>, Item> delegate;
 
     public YaldaItemFabricImpl(String internalName) {
@@ -88,6 +89,11 @@ public class YaldaItemFabricImpl implements YaldaItemFabric {
                 .filter(mechanic -> mechanic instanceof ItemUseMechanicFabric)
                 .map(mechanic -> (ItemUseMechanicFabric) mechanic)
                 .toList();
+
+        itemFinishUseMechanics = getMechanics().stream()
+                .filter(mechanic -> mechanic instanceof ItemFinishUseMechanicFabric)
+                .map(mechanic -> (ItemFinishUseMechanicFabric) mechanic)
+                .toList();
     }
 
     @Override
@@ -115,7 +121,7 @@ public class YaldaItemFabricImpl implements YaldaItemFabric {
 
     @Override
     public List<ItemFinishUseMechanicFabric> getItemFinishUseMechanic() {
-        return List.of();
+        return itemFinishUseMechanics;
     }
 
     @Override

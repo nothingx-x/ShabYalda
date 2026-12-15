@@ -2,7 +2,7 @@ plugins {
     id("java")
 }
 
-group = "xyz.nothing.yaldaitems"
+group = "xyz.nothing.shabyalda"
 version = "1.0-SNAPSHOT"
 
 repositories {

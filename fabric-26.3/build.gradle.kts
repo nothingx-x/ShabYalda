@@ -5,9 +5,9 @@ plugins {
 }
 
 evaluationDependsOn(":core")
-group = "xyz.nothing.yaldaitems"
+group = "xyz.nothing.shabyalda"
 version = "${project.property("version").toString()}+${project.property("minecraft_version")}"
-base.archivesName = "yalda-items-fabric"
+base.archivesName = "shab-yalda-fabric"
 
 repositories {
 
@@ -17,7 +17,7 @@ loom {
     splitEnvironmentSourceSets()
 
     mods {
-        register("yalda-items") {
+        register("shab-yalda") {
             sourceSet(sourceSets.main.get())
             sourceSet(sourceSets.getByName("client"))
         }
@@ -27,7 +27,7 @@ loom {
 fabricApi {
     configureDataGeneration {
         client = true
-        modId = "yalda-items"
+        modId = "shab-yalda"
     }
 }
 

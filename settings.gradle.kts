@@ -1,4 +1,4 @@
-rootProject.name = "yalda-items"
+rootProject.name = "shab-yalda"
 pluginManagement {
 
     repositories {

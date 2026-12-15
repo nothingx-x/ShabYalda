@@ -17,6 +17,9 @@
                   <Item>
                     <option name="path" value="neoforge-26.1.2/src/main/resources/yalda_items.mixins.json" />
                   </Item>
+                  <Item>
+                    <option name="path" value="fabric-26.1.2/src/main/resources/shab-yalda.mixins.json" />
+                  </Item>
                 </list>
               </option>
             </SchemaInfo>

@@ -1,6 +1,6 @@
 {
   "required": true,
-  "package": "xyz.nothing.yaldaitems.mixin",
+  "package": "xyz.nothing.shabyalda.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
 

@@ -1,8 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "yalda-items",
+	"id": "shab-yalda",
 	"version": "${version}",
-	"name": "§cYalda Items",
+	"name": "§cShab Yalda",
 	"description": "A modpack that adds Yalda night (an Iranian holiday) items into your game.",
 	"authors": [
 		"nothingx-x"
@@ -12,15 +12,15 @@
 		"sources": "https://github.com/nothingx-x/YaldaItems"
 	},
 	"license": "GPL-3.0",
-	"icon": "assets/yalda-items/icon.png",
+	"icon": "assets/shab-yalda/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"xyz.nothing.yaldaitems.YaldaItems"
+			"xyz.nothing.shabyalda.YaldaItems"
 		]
 	},
 	"mixins": [
-		"yalda-items.mixins.json"
+		"shab-yalda.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.16.0",

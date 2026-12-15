@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "xyz.nothing.shabyalda.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "BiomeTemperatureMixin",
+    "EntityAttackDamageMixin",
+    "ExampleMixin",
+    "ItemFinishUsingMixin",
+    "MobSpawnMixin",
+    "MobTargetSelectorAccessor",
+    "SnowballDamageMixin",
+    "SnowGolemAggressionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+	}
+}

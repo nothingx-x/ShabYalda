@@ -6,9 +6,9 @@ plugins {
 
 evaluationDependsOn(":core")
 
-group = "xyz.nothing.yaldaitems"
+group = "xyz.nothing.shabyalda"
 version = "${project.property("mod_version").toString()}+${project.property("minecraft_version")}"
-base.archivesName = "yalda-items-neoforge"
+base.archivesName = "shab-yalda-neoforge"
 
 repositories {
     mavenCentral()

@@ -4,30 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Rename package yaldaitems to shabyalda and mod name from yalda-items to shab-yalda">
-      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/client/java/xyz/nothing/shabyalda/GreetingYaldaScreen.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/client/java/xyz/nothing/shabyalda/ShabYaldaClient.java" afterDir="false" />
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Move mixins into common&#10;Add greeting screen&#10;Rename main class to ShabYalda">
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/client/java/xyz/nothing/shabyalda/Greeting.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/build.gradle.kts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaBlocks.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaBlocks.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaComponents.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaComponents.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/data/YaldaWorldData.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/data/YaldaWorldData.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/YaldaItemFabricImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/YaldaItemFabricImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/anar/AnarUseMechanic.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/anar/AnarUseMechanic.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/listener/GreetingListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/listener/GreetingListener.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/listener/WorldListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/listener/WorldListener.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/manager/ItemManagerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/manager/ItemManagerImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/BiomeTemperatureMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz.nothing.shabyalda/mixin/BiomeTemperatureMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/EntityAttackDamageMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz.nothing.shabyalda/mixin/EntityAttackDamageMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/ExampleMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz.nothing.shabyalda/mixin/ExampleMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/ItemFinishUsingMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz.nothing.shabyalda/mixin/ItemFinishUsingMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/MobSpawnMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz.nothing.shabyalda/mixin/MobSpawnMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/MobTargetSelectorAccessor.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz.nothing.shabyalda/mixin/MobTargetSelectorAccessor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/SnowGolemAggressionMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz.nothing.shabyalda/mixin/SnowGolemAggressionMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/SnowballDamageMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz.nothing.shabyalda/mixin/SnowballDamageMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/registry/ItemRegistry.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/registry/YaldaItemRegistry.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/client/java/xyz/nothing/shabyalda/ShabYaldaClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/client/java/xyz/nothing/shabyalda/ShabYaldaClient.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -493,7 +473,8 @@
     <MESSAGE value="Make all bioms snowy" />
     <MESSAGE value="Add custom item blocks" />
     <MESSAGE value="Rename package yaldaitems to shabyalda and mod name from yalda-items to shab-yalda" />
-    <option name="LAST_COMMIT_MESSAGE" value="Rename package yaldaitems to shabyalda and mod name from yalda-items to shab-yalda" />
+    <MESSAGE value="Move mixins into common&#10;Add greeting screen&#10;Rename main class to ShabYalda" />
+    <option name="LAST_COMMIT_MESSAGE" value="Move mixins into common&#10;Add greeting screen&#10;Rename main class to ShabYalda" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

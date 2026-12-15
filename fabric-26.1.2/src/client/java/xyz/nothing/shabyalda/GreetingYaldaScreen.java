@@ -13,6 +13,6 @@ public class GreetingYaldaScreen extends Screen {
     @Override
     public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a) {
         super.extractRenderState(graphics, mouseX, mouseY, a);
-        graphics.text(this.font, "Special Button", 40, 40 - this.font.lineHeight - 10, 0xFFFFFFFF, true);
+        graphics.text(this.font, Greeting.TEXT, 40, 40 - this.font.lineHeight - 10, 0xFFFFFFFF, true);
     }
 }

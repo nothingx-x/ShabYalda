@@ -4,6 +4,7 @@ package xyz.nothing.shabyalda;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
+import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 
 public class ShabYaldaClient implements ClientModInitializer {
@@ -26,9 +27,9 @@ public class ShabYaldaClient implements ClientModInitializer {
                 if (joinDelayTicks > 0) {
                     joinDelayTicks--;
                 } else {
-
+                    pendingWelcomeScreen = false;
                     client.execute(() -> {
-                        client.setScreenAndShow(new GreetingYaldaScreen(Component.literal("Yalda Mobarak!")));
+                        Minecraft.getInstance().setScreen(new GreetingYaldaScreen(Component.literal("Yalda Mobarak!")));
                     });
                 }
             }

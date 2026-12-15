@@ -53,7 +53,7 @@ public class ShabYalda implements ModInitializer {
         itemManager.initialize();
         YaldaBlocks.initialize();
 
-        PayloadTypeRegistry.serverboundPlay().register(GreetedPayload.TYPE, GreetedPayload.CODEC);
+        PayloadTypeRegistry.clientboundPlay().register(GreetedPayload.TYPE, GreetedPayload.CODEC);
 
         LootTableEvents.MODIFY.register((key, tableBuilder, source, holder) -> {
             if (source.isBuiltin() &&

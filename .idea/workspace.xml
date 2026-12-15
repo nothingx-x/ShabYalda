@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Fix common package structure">
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Add README.md">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -452,7 +451,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Add new mixin for game modification, Add yalda item impl, Add item registry. Add item manager implementation" />
     <MESSAGE value="Add basic item code" />
     <MESSAGE value="Add basic item code" />
     <MESSAGE value="Implement ItemFinishUseMechanic" />
@@ -477,7 +475,8 @@
     <MESSAGE value="Implement AnarEatMechanic and fix ItemFinishUsingMechanic calling" />
     <MESSAGE value="Remove YaldaWorldData.java from neoforge" />
     <MESSAGE value="Fix common package structure" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fix common package structure" />
+    <MESSAGE value="Add README.md" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add README.md" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

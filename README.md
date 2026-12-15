@@ -1,7 +1,7 @@
 <div align="center">
+<img src="/assets/shabyalda.png" alt="shab yalda" aria-label="shab yalda">
 
-# ShabYalda
-
+# Shab Yalda
 [![Minecraft](https://img.shields.io/badge/Minecraft-26.1.2_·_26.3-62B47A)](https://minecraft.net)
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue)](LICENSE)
 

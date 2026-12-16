@@ -1,4 +1,4 @@
-package xyz.nothing.shabyalda;
+package xyz.nothing.shabyalda.core;
 
 
 public class Greeting {

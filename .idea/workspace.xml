@@ -4,11 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Fix MobConversionMixin and Add WorldRegionMixin for proper mob conversion">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/client/java/xyz/nothing/shabyalda/ShabYaldaClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/client/java/xyz/nothing/shabyalda/ShabYaldaClient.java" afterDir="false" />
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Move GreetedPayload to common">
+      <change afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/shabyalda/core/YaldaItemRegistry.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/packet/GreetedPayload.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/packet/GreetedPayload.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/manager/ItemManagerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/manager/ItemManagerImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/registry/YaldaItemRegistry.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/registry/YaldaItemRegistryImpl.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,8 +49,8 @@
       <list>
         <option value="Enum" />
         <option value="Record" />
-        <option value="Interface" />
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
@@ -130,11 +131,11 @@
       <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/models/block" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/core/src/main/java/xyz/nothing/shabyalda/core" />
       <recent name="$PROJECT_DIR$/common-26.1.2/src/main/java" />
       <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/textures/block" />
       <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/models/block" />
       <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/items" />
-      <recent name="$PROJECT_DIR$/commons-26.1.2/src/main" />
     </key>
     <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
       <recent name="xyz.nothing.shabyalda.mixin" />
@@ -454,7 +455,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Add basic item code" />
     <MESSAGE value="Implement ItemFinishUseMechanic" />
     <MESSAGE value="Add license" />
     <MESSAGE value="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl" />
@@ -479,7 +479,8 @@
     <MESSAGE value="Fix common package structure" />
     <MESSAGE value="Add README.md" />
     <MESSAGE value="Fix MobConversionMixin and Add WorldRegionMixin for proper mob conversion" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fix MobConversionMixin and Add WorldRegionMixin for proper mob conversion" />
+    <MESSAGE value="Move GreetedPayload to common" />
+    <option name="LAST_COMMIT_MESSAGE" value="Move GreetedPayload to common" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

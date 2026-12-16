@@ -15,16 +15,17 @@ import org.slf4j.LoggerFactory;
 import xyz.nothing.shabyalda.YaldaComponents;
 import xyz.nothing.shabyalda.ShabYalda;
 import xyz.nothing.shabyalda.core.ItemManager;
+import xyz.nothing.shabyalda.core.YaldaItemRegistry;
 import xyz.nothing.shabyalda.core.mechanic.Mechanic;
 import xyz.nothing.shabyalda.event.ItemFinishUsingCallback;
 import xyz.nothing.shabyalda.item.YaldaItemFabric;
-import xyz.nothing.shabyalda.registry.YaldaItemRegistry;
+import xyz.nothing.shabyalda.registry.YaldaItemRegistryImpl;
 
 public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
     private static final Logger LOGGER = LoggerFactory.getLogger(ShabYalda.MOD_ID);
-    private final YaldaItemRegistry yaldaItemRegistry;
+    private final YaldaItemRegistry<YaldaItemFabric> yaldaItemRegistry;
 
-    public ItemManagerImpl(YaldaItemRegistry yaldaItemRegistry) {
+    public ItemManagerImpl(YaldaItemRegistry<YaldaItemFabric> yaldaItemRegistry) {
         this.yaldaItemRegistry = yaldaItemRegistry;
     }
 
@@ -34,7 +35,7 @@ public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
             item.setup();
             Item itemStack = item.createItem();
             Registry.register(BuiltInRegistries.ITEM, item.itemKey(), itemStack);
-            CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(output -> {
+            CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register(output -> {
                 output.accept(itemStack);
             });
         }

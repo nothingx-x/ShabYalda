@@ -15,13 +15,14 @@ import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import xyz.nothing.shabyalda.core.YaldaItemRegistry;
 import xyz.nothing.shabyalda.item.YaldaItemFabric;
 import xyz.nothing.shabyalda.item.builtin.anar.Anar;
 import xyz.nothing.shabyalda.listener.GreetingListener;
 import xyz.nothing.shabyalda.listener.WorldListener;
 import xyz.nothing.shabyalda.manager.ItemManagerImpl;
 import xyz.nothing.shabyalda.packet.GreetedPayload;
-import xyz.nothing.shabyalda.registry.YaldaItemRegistry;
+import xyz.nothing.shabyalda.registry.YaldaItemRegistryImpl;
 
 import java.util.Random;
 import java.util.Set;
@@ -32,7 +33,7 @@ public class ShabYalda implements ModInitializer {
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     private final Random random = new Random();
-    private YaldaItemRegistry yaldaItemRegistry;
+    private YaldaItemRegistry<YaldaItemFabric> yaldaItemRegistry;
 
     @Override
     public void onInitialize() {
@@ -42,7 +43,7 @@ public class ShabYalda implements ModInitializer {
         // Proceed with mild caution.
 
         LOGGER.info("Hello Yalda Items!");
-        yaldaItemRegistry = new YaldaItemRegistry();
+        yaldaItemRegistry = new YaldaItemRegistryImpl();
         ItemManagerImpl itemManager = new ItemManagerImpl(yaldaItemRegistry);
 
         yaldaItemRegistry.register(new Anar().build());

@@ -6,6 +6,7 @@ import net.minecraft.client.gui.components.MultiLineTextWidget;
 import net.minecraft.client.gui.components.toasts.SystemToast;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
+import xyz.nothing.shabyalda.core.Greeting;
 
 public class GreetingYaldaScreen extends Screen {
     protected GreetingYaldaScreen(Component title) {

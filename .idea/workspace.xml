@@ -4,12 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Fix WorldRegionMixin and add mc to exported file names">
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Fix random loot generation">
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kado/KadoOpeningMechanic.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/shabyalda/core/constant/Constants.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/shabyalda/core/constant/Constants.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaRandom.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaRandom.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kado/Kado.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kado/Kado.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kado_banafsh/KadoBanafsh.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kado_banafsh/KadoBanafsh.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/quran/QuranUseMechanic.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/quran/QuranUseMechanic.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/listener/GreetingListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/listener/GreetingListener.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -449,14 +453,19 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="COLUMN_ID_WIDTH">
+                <map>
+                  <entry key="Table.Default.Date.ColumnIdWidth" value="186" />
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Add neoforge version 26.1.2" />
     <MESSAGE value="Add implementation for neoforge 26.1.2, separate resources into common-26.1.2" />
     <MESSAGE value="Make all bioms snowy" />
     <MESSAGE value="Add custom item blocks" />
@@ -481,7 +490,8 @@
     <MESSAGE value="Add a class and folder for each item and register it" />
     <MESSAGE value="Fix WorldRegionMixin and add mc to exported file names" />
     <MESSAGE value="Fix WorldRegionMixin and add mc to exported file" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fix WorldRegionMixin and add mc to exported file" />
+    <MESSAGE value="Fix random loot generation" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fix random loot generation" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

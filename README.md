@@ -10,7 +10,7 @@
 
 ### A mod for adding Yalda items and atmosphere to your game
 
-**More than 15 items, a custom snow golem that attacks you, the Quran, Divan-e Hafez, and more..**
+**More than 15 items, custom snowmen that attack you, the Quran, Divan-e Hafez, and more..**
 
 </div>
 
@@ -21,28 +21,29 @@
 >
 > **So make sure to not run it for your main worlds. or take backup first.**
 
-[توضیحات فارسی رو در پایین صفحه قرار دادم.](#فارسی)
+> [!NOTE] 
+> Sheeps are replaced by snowmen
 
-## English
+توضیحات فارسی رو در پایین صفحه قرار دادم.
+
+**English**
 
 ## What is Yalda (Shab e Chele)
 
-Yalda night, or **Shab e Chele**, is one of the oldest Iranian holidays. It starts in the longest night of the year,
+Yalda night, or **Shab e Chele**, is one of the oldest Iranian holidays. It starts on the longest night of the year,
 beginning with the winter solstice in the Northern Hemisphere. So days will be getting longer.
 
 Every year, in last day of autumn, Iranians celebrate this night and gather together with families.
 
 In Yalda, people usually eat pomegranate (anar in Persian), melon (hendevaneh in Persian) and persimmon (khormaloo).
-Eating these
-fruits is a symbol of energy. Hazelnuts is also common.
+Eating these fruits is a symbol of energy. Hazelnuts is also common.
 
 In the Southern Hemisphere, by contrast, this same night is the shortest of the year.
 
 ## Overview
 
-ShabYalda mod turns your worlds into snowy rainy and cold. it angers the snowmen , most mobs will be turned into snowman
-and
-start attacking you. Your goal as a survivor is to kill snowmen and gather Yalda items.
+ShabYalda mod turns your worlds into snowy rainy and cold. it angers the snowmen, most mobs will be turned into snowman
+and start attacking you. Your goal as a survivor is to kill snowmen and gather Yalda items.
 
 Each snowman has 70% chance to drop one of the Yalda items.
 
@@ -86,23 +87,22 @@ No
 
 Absolutely, as long as it follows the license
 
-#### Can I contribute to the project?
-
-Yes. read the guideline.
-
 ---
 <div align="right">
 
-## فارسی
+**فارسی**
 
 ### یک ماد برای افزودن وسایل و فضای یلدایی به بازی شما
 
-**بیشتر از 15 وسیله، یک آدم برفی که به شما حمله میکند، قرآن، دیوان حافظ و..**
+**بیشتر از 15 وسیله، آدم برفی که به شما حمله میکند، قرآن، دیوان حافظ و..**
 
 > [!CAUTION]
 > این ماد دنیای شما رو برفی، بارونی و سرد میکند.
 >
 > پس مطمئن باشید که در دنیای اصلی تان اجرایش نکنید. یا اول بک آپ بگیرید.
+
+> [!NOTE]
+> گوسفند ها با آدم برفی جایگزین شدند.
 
 ## شب یلدا چیست
 
@@ -161,8 +161,5 @@ Yes. read the guideline.
 
 #### آیا میتوانم از این استفاده کنم و نسخه جدیدی بسازم؟
 حتما، فقط مطابق لایسنس پیش برو.
-
-#### آیا می توانم به پروژه مشارکت کنم؟
-بله. راهنما را ابتدا بخوان.
 
 </div>

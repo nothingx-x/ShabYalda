@@ -48,6 +48,7 @@ public class ShabYalda implements ModInitializer {
 
         yaldaItemRegistry = new YaldaItemRegistryImpl();
         ItemManagerImpl itemManager = new ItemManagerImpl(yaldaItemRegistry);
+        yaldaRandom = new YaldaRandom(yaldaItemRegistry);
 
         PayloadTypeRegistry.clientboundPlay().register(GreetedPayload.TYPE, GreetedPayload.CODEC);
 
@@ -60,14 +61,13 @@ public class ShabYalda implements ModInitializer {
         yaldaItemRegistry.register(new Fandoogh().build());
         yaldaItemRegistry.register(new Gerdoo().build());
         yaldaItemRegistry.register(new Hendovane().build());
-        yaldaItemRegistry.register(new Kado().build());
-        yaldaItemRegistry.register(new KadoBanafsh().build());
+        yaldaItemRegistry.register(new Kado(yaldaRandom).build());
+        yaldaItemRegistry.register(new KadoBanafsh(yaldaRandom).build());
         yaldaItemRegistry.register(new Kadoo().build());
         yaldaItemRegistry.register(new Peste().build());
         yaldaItemRegistry.register(new Quran().build());
         yaldaItemRegistry.register(new Tokhme().build());
         itemManager.initialize();
-        yaldaRandom = new YaldaRandom(yaldaItemRegistry);
 
         // TODO:
         // currently blocks have bugs in their texture

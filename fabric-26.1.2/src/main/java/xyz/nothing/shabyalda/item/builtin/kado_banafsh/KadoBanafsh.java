@@ -6,15 +6,24 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import xyz.nothing.shabyalda.YaldaComponents;
+import xyz.nothing.shabyalda.YaldaRandom;
 import xyz.nothing.shabyalda.core.Builder;
 import xyz.nothing.shabyalda.item.YaldaItemFabric;
 import xyz.nothing.shabyalda.item.YaldaItemFabricImpl;
+import xyz.nothing.shabyalda.item.builtin.kado.KadoOpeningMechanic;
 
 public class KadoBanafsh implements Builder<YaldaItemFabric> {
+    private final YaldaRandom yaldaRandom;
+
+    public KadoBanafsh(YaldaRandom yaldaRandom) {
+        this.yaldaRandom = yaldaRandom;
+    }
+
     @Override
     public YaldaItemFabric build() {
         YaldaItemFabric item = new YaldaItemFabricImpl("kado-banafsh");
         item.setDisplayName("§dKado");
+        item.addMechanic(new KadoOpeningMechanic(yaldaRandom));
         item.setDelegateConstructor(existing -> {
             Item.Properties properties = new Item.Properties();
 

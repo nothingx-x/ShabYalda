@@ -6,10 +6,8 @@ import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
@@ -24,35 +22,30 @@ import xyz.nothing.shabyalda.manager.ItemManagerImpl;
 import xyz.nothing.shabyalda.packet.GreetedPayload;
 import xyz.nothing.shabyalda.registry.YaldaItemRegistryImpl;
 
-import java.util.Random;
-import java.util.Set;
-
 public class ShabYalda implements ModInitializer {
     public static final String MOD_ID = "shab-yalda";
-
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
-    private final Random random = new Random();
+    private YaldaRandom yaldaRandom;
     private YaldaItemRegistry<YaldaItemFabric> yaldaItemRegistry;
 
     @Override
     public void onInitialize() {
+        LOGGER.info("Initializing {}..", MOD_ID);
 
-        // This code runs as soon as Minecraft is in a mod-load-ready state.
-        // However, some things (like resources) may still be uninitialized.
-        // Proceed with mild caution.
-
-        LOGGER.info("Hello Yalda Items!");
         yaldaItemRegistry = new YaldaItemRegistryImpl();
+        yaldaRandom = new YaldaRandom(yaldaItemRegistry);
         ItemManagerImpl itemManager = new ItemManagerImpl(yaldaItemRegistry);
 
-        yaldaItemRegistry.register(new Anar().build());
+        PayloadTypeRegistry.clientboundPlay().register(GreetedPayload.TYPE, GreetedPayload.CODEC);
 
         YaldaComponents.initialize();
+        yaldaItemRegistry.register(new Anar().build());
         itemManager.initialize();
-        YaldaBlocks.initialize();
 
-        PayloadTypeRegistry.clientboundPlay().register(GreetedPayload.TYPE, GreetedPayload.CODEC);
+        // TODO:
+        // currently blocks have bugs in their texture
+        // YaldaBlocks.initialize();
 
         LootTableEvents.MODIFY.register((key, tableBuilder, source, holder) -> {
             if (source.isBuiltin() &&
@@ -61,34 +54,19 @@ public class ShabYalda implements ModInitializer {
                     EntityType.SKELETON.getDefaultLootTable().orElseThrow().equals(key)
             ) {
                 LootPool.Builder pool = LootPool.lootPool()
-                        .add(LootItem.lootTableItem(this::getRandomItem)
+                        .add(LootItem.lootTableItem(() -> yaldaRandom.getRandomItem())
                                 .when(LootItemRandomChanceCondition.randomChance(0.7F))
                         );
                 tableBuilder.withPool(pool);
             }
         });
-
         WorldListener worldListener = new WorldListener();
         ServerTickEvents.END_SERVER_TICK.register(worldListener);
         ServerLifecycleEvents.SERVER_STOPPING.register(worldListener);
-        
         ServerPlayerEvents.JOIN.register(new GreetingListener());
     }
 
     public static Identifier id(String path) {
         return Identifier.fromNamespaceAndPath(MOD_ID, path);
-    }
-
-    private Item getRandomItem() {
-        int i = 0;
-        Set<YaldaItemFabric> all = yaldaItemRegistry.all();
-        int r = random.nextInt(all.size());
-        for (YaldaItemFabric item : all) {
-            if (i == r) {
-                return BuiltInRegistries.ITEM.get(item.itemKey()).orElseThrow().value();
-            }
-            i++;
-        }
-        throw new IllegalArgumentException();
     }
 }

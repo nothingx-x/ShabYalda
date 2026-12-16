@@ -5,11 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Move GreetedPayload to common">
-      <change afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/shabyalda/core/YaldaItemRegistry.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaRandom.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/manager/ItemManagerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/manager/ItemManagerImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/registry/YaldaItemRegistry.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/registry/YaldaItemRegistryImpl.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,8 +47,8 @@
       <list>
         <option value="Enum" />
         <option value="Record" />
-        <option value="Class" />
         <option value="Interface" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -138,6 +136,7 @@
       <recent name="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/yalda-items/items" />
     </key>
     <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="xyz.nothing.shabyalda" />
       <recent name="xyz.nothing.shabyalda.mixin" />
       <recent name="xyz.nothing.shabyalda.data" />
     </key>

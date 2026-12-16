@@ -14,7 +14,7 @@ public class KadoBanafsh implements Builder<YaldaItemFabric> {
     @Override
     public YaldaItemFabric build() {
         YaldaItemFabric item = new YaldaItemFabricImpl("kado-banafsh");
-        item.setDisplayName("§cKado");
+        item.setDisplayName("§dKado");
         item.setDelegateConstructor(existing -> {
             Item.Properties properties = new Item.Properties();
 

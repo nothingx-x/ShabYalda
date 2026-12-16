@@ -6,28 +6,44 @@ import net.minecraft.world.item.Item;
 import xyz.nothing.shabyalda.core.YaldaItemRegistry;
 import xyz.nothing.shabyalda.item.YaldaItemFabric;
 
-import java.security.SecureRandom;
-import java.util.Random;
-import java.util.Set;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+import java.util.concurrent.ThreadLocalRandom;
 
 public class YaldaRandom {
-    private final SecureRandom random = new SecureRandom();
     private final YaldaItemRegistry<YaldaItemFabric> registry;
+    private final List<YaldaItemFabric> bag = new ArrayList<>();
+    private YaldaItemFabric lastItem;
 
     public YaldaRandom(YaldaItemRegistry<YaldaItemFabric> registry) {
         this.registry = registry;
     }
 
-    public Item getRandomItem() {
-        int i = 0;
-        Set<YaldaItemFabric> all = registry.all();
-        int r = random.nextInt(all.size());
-        for (YaldaItemFabric item : all) {
-            if (i == r) {
-                return BuiltInRegistries.ITEM.get(item.itemKey()).orElseThrow().value();
-            }
-            i++;
+    public synchronized Item getRandomItem() {
+        if (bag.isEmpty()) {
+            refillBag();
         }
-        throw new IllegalArgumentException();
+
+        YaldaItemFabric item = bag.removeLast();
+        lastItem = item;
+        return BuiltInRegistries.ITEM.get(item.itemKey()).orElseThrow().value();
+    }
+
+    private void refillBag() {
+        bag.clear();
+        bag.addAll(registry.all());
+        if (bag.isEmpty()) {
+            throw new IllegalStateException("No Yalda items registered");
+        }
+
+        Collections.shuffle(bag, ThreadLocalRandom.current());
+
+        // Avoid repeating the previous item as the first draw of the new bag.
+        if (bag.size() > 1 && lastItem != null
+                && bag.getLast().getInternalName().equals(lastItem.getInternalName())) {
+            int swapIndex = ThreadLocalRandom.current().nextInt(bag.size() - 1);
+            Collections.swap(bag, swapIndex, bag.size() - 1);
+        }
     }
 }

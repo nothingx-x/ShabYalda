@@ -4,12 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Add a class and folder for each item and register it">
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Fix WorldRegionMixin and add mc to exported file names">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/WorldRegionMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/WorldRegionMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/build.gradle.kts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.3/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.3/build.gradle.kts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/neoforge-26.1.2/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/neoforge-26.1.2/build.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaRandom.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaRandom.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kado_banafsh/KadoBanafsh.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kado_banafsh/KadoBanafsh.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -456,8 +456,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Fix fabric loader version" />
-    <MESSAGE value="Add neoforge version 26.1.2" />
     <MESSAGE value="Add neoforge version 26.1.2" />
     <MESSAGE value="Add implementation for neoforge 26.1.2, separate resources into common-26.1.2" />
     <MESSAGE value="Make all bioms snowy" />
@@ -481,7 +479,9 @@
     <MESSAGE value="Add a class for each items. register them in main class" />
     <MESSAGE value="Add a class and folder for each item and register it" />
     <MESSAGE value="Add a class and folder for each item and register it" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add a class and folder for each item and register it" />
+    <MESSAGE value="Fix WorldRegionMixin and add mc to exported file names" />
+    <MESSAGE value="Fix WorldRegionMixin and add mc to exported file" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fix WorldRegionMixin and add mc to exported file" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

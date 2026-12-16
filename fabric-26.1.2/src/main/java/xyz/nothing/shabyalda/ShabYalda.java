@@ -9,7 +9,6 @@ import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.storage.loot.LootPool;
-import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -31,6 +30,7 @@ import xyz.nothing.shabyalda.item.builtin.quran.Quran;
 import xyz.nothing.shabyalda.item.builtin.tokhme.Tokhme;
 import xyz.nothing.shabyalda.listener.GreetingListener;
 import xyz.nothing.shabyalda.listener.WorldListener;
+import xyz.nothing.shabyalda.loot.YaldaLootEntry;
 import xyz.nothing.shabyalda.manager.ItemManagerImpl;
 import xyz.nothing.shabyalda.packet.GreetedPayload;
 import xyz.nothing.shabyalda.registry.YaldaItemRegistryImpl;
@@ -47,7 +47,6 @@ public class ShabYalda implements ModInitializer {
         LOGGER.info("Initializing {}..", MOD_ID);
 
         yaldaItemRegistry = new YaldaItemRegistryImpl();
-        yaldaRandom = new YaldaRandom(yaldaItemRegistry);
         ItemManagerImpl itemManager = new ItemManagerImpl(yaldaItemRegistry);
 
         PayloadTypeRegistry.clientboundPlay().register(GreetedPayload.TYPE, GreetedPayload.CODEC);
@@ -68,6 +67,7 @@ public class ShabYalda implements ModInitializer {
         yaldaItemRegistry.register(new Quran().build());
         yaldaItemRegistry.register(new Tokhme().build());
         itemManager.initialize();
+        yaldaRandom = new YaldaRandom(yaldaItemRegistry);
 
         // TODO:
         // currently blocks have bugs in their texture
@@ -75,12 +75,12 @@ public class ShabYalda implements ModInitializer {
 
         LootTableEvents.MODIFY.register((key, tableBuilder, source, holder) -> {
             if (source.isBuiltin() &&
-                    EntityType.SNOW_GOLEM.getDefaultLootTable().orElseThrow().equals(key) ||
-                    EntityType.ZOMBIE.getDefaultLootTable().orElseThrow().equals(key) ||
-                    EntityType.SKELETON.getDefaultLootTable().orElseThrow().equals(key)
+                    (EntityType.SNOW_GOLEM.getDefaultLootTable().orElseThrow().equals(key) ||
+                            EntityType.ZOMBIE.getDefaultLootTable().orElseThrow().equals(key) ||
+                            EntityType.SKELETON.getDefaultLootTable().orElseThrow().equals(key))
             ) {
                 LootPool.Builder pool = LootPool.lootPool()
-                        .add(LootItem.lootTableItem(() -> yaldaRandom.getRandomItem())
+                        .add(YaldaLootEntry.builder(yaldaRandom)
                                 .when(LootItemRandomChanceCondition.randomChance(0.7F))
                         );
                 tableBuilder.withPool(pool);

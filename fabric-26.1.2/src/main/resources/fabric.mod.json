@@ -3,13 +3,13 @@
 	"id": "shab-yalda",
 	"version": "${version}",
 	"name": "§cShab Yalda",
-	"description": "A modpack that adds Yalda night (an Iranian holiday) items into your game.",
+	"description": "A mod that adds Yalda night (an Iranian holiday) items into your game.",
 	"authors": [
 		"nothingx-x"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/nothingx-x/YaldaItems"
+		"homepage": "https://github.com/nothingx-x/ShabYalda",
+		"sources": "https://github.com/nothingx-x/ShabYalda"
 	},
 	"license": "GPL-3.0",
 	"icon": "assets/shab-yalda/icon.png",

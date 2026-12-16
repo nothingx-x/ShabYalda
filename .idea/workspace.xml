@@ -4,18 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Add README.md">
-      <change afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/SnowGolemMobCapMixin.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/WorldRegionMixin.java" afterDir="false" />
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Fix MobConversionMixin and Add WorldRegionMixin for proper mob conversion">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/BiomeTemperatureMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/BiomeTemperatureMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/EntityAttackDamageMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/EntityAttackDamageMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/ExampleMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/ExampleMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/MobSpawnMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/MobConversionMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/MobTargetSelectorAccessor.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/MobTargetSelectorAccessor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/SnowGolemAggressionMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/SnowGolemAggressionMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/SnowballDamageMixin.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/mixin/SnowballDamageMixin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/shab-yalda.mixins.json" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/shab-yalda.mixins.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/client/java/xyz/nothing/shabyalda/ShabYaldaClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/client/java/xyz/nothing/shabyalda/ShabYaldaClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/packet/GreetedPayload.java" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/java/xyz/nothing/shabyalda/packet/GreetedPayload.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -462,7 +455,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Add basic item code" />
-    <MESSAGE value="Add basic item code" />
     <MESSAGE value="Implement ItemFinishUseMechanic" />
     <MESSAGE value="Add license" />
     <MESSAGE value="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl" />
@@ -486,7 +478,8 @@
     <MESSAGE value="Remove YaldaWorldData.java from neoforge" />
     <MESSAGE value="Fix common package structure" />
     <MESSAGE value="Add README.md" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add README.md" />
+    <MESSAGE value="Fix MobConversionMixin and Add WorldRegionMixin for proper mob conversion" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fix MobConversionMixin and Add WorldRegionMixin for proper mob conversion" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

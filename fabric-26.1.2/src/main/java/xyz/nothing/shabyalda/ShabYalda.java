@@ -16,6 +16,19 @@ import org.slf4j.LoggerFactory;
 import xyz.nothing.shabyalda.core.YaldaItemRegistry;
 import xyz.nothing.shabyalda.item.YaldaItemFabric;
 import xyz.nothing.shabyalda.item.builtin.anar.Anar;
+import xyz.nothing.shabyalda.item.builtin.badoom.Badoom;
+import xyz.nothing.shabyalda.item.builtin.chips_pack.ChipsPack;
+import xyz.nothing.shabyalda.item.builtin.chips_slice.ChipsSlice;
+import xyz.nothing.shabyalda.item.builtin.divan_hafez.DivanHafez;
+import xyz.nothing.shabyalda.item.builtin.fandoogh.Fandoogh;
+import xyz.nothing.shabyalda.item.builtin.gerdoo.Gerdoo;
+import xyz.nothing.shabyalda.item.builtin.hendovane.Hendovane;
+import xyz.nothing.shabyalda.item.builtin.kado.Kado;
+import xyz.nothing.shabyalda.item.builtin.kadoo.Kadoo;
+import xyz.nothing.shabyalda.item.builtin.kadoo_banafsh.KadooBanafsh;
+import xyz.nothing.shabyalda.item.builtin.peste.Peste;
+import xyz.nothing.shabyalda.item.builtin.quran.Quran;
+import xyz.nothing.shabyalda.item.builtin.tokhme.Tokhme;
 import xyz.nothing.shabyalda.listener.GreetingListener;
 import xyz.nothing.shabyalda.listener.WorldListener;
 import xyz.nothing.shabyalda.manager.ItemManagerImpl;
@@ -41,6 +54,19 @@ public class ShabYalda implements ModInitializer {
 
         YaldaComponents.initialize();
         yaldaItemRegistry.register(new Anar().build());
+        yaldaItemRegistry.register(new Badoom().build());
+        yaldaItemRegistry.register(new ChipsPack().build());
+        yaldaItemRegistry.register(new ChipsSlice().build());
+        yaldaItemRegistry.register(new DivanHafez().build());
+        yaldaItemRegistry.register(new Fandoogh().build());
+        yaldaItemRegistry.register(new Gerdoo().build());
+        yaldaItemRegistry.register(new Hendovane().build());
+        yaldaItemRegistry.register(new Kado().build());
+        yaldaItemRegistry.register(new Kadoo().build());
+        yaldaItemRegistry.register(new KadooBanafsh().build());
+        yaldaItemRegistry.register(new Peste().build());
+        yaldaItemRegistry.register(new Quran().build());
+        yaldaItemRegistry.register(new Tokhme().build());
         itemManager.initialize();
 
         // TODO:

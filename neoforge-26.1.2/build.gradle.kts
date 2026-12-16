@@ -7,7 +7,7 @@ plugins {
 evaluationDependsOn(":core")
 
 group = "xyz.nothing.shabyalda"
-version = "${project.property("mod_version").toString()}+${project.property("minecraft_version")}"
+version = "${project.property("mod_version").toString()}+mc${project.property("minecraft_version")}"
 base.archivesName = "shab-yalda-neoforge"
 
 repositories {

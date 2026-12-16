@@ -6,7 +6,7 @@ plugins {
 
 evaluationDependsOn(":core")
 group = "xyz.nothing.shabyalda"
-version = "${project.property("version").toString()}+${project.property("minecraft_version")}"
+version = "${project.property("version").toString()}+mc${project.property("minecraft_version")}"
 base.archivesName = "shab-yalda-fabric"
 
 repositories {

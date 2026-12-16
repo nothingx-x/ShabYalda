@@ -1,11 +1,10 @@
 package xyz.nothing.shabyalda.item.builtin.anar;
 
 
-import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.core.particles.ParticleTypes;
-import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.phys.Vec3;
@@ -15,11 +14,12 @@ import xyz.nothing.shabyalda.ShabYalda;
 import xyz.nothing.shabyalda.core.Priority;
 import xyz.nothing.shabyalda.core.mechanic.AbstractMechanic;
 import xyz.nothing.shabyalda.item.mechanic.ItemFinishUseMechanicFabric;
-import xyz.nothing.shabyalda.item.mechanic.ItemUseMechanicFabric;
+import xyz.nothing.shabyalda.util.YaldaTime;
 
 public class AnarEatMechanic extends AbstractMechanic implements ItemFinishUseMechanicFabric {
     public static final String ID = "anar_eat";
     private static final Logger LOGGER = LoggerFactory.getLogger(ShabYalda.MOD_ID);
+    private static final int NIGHT_BUFF_DURATION_TICKS = 20 * 30;
 
     protected AnarEatMechanic() {
         super(ID);
@@ -57,5 +57,9 @@ public class AnarEatMechanic extends AbstractMechanic implements ItemFinishUseMe
             });
         }
 
+        if (YaldaTime.isNight(level)) {
+            player.addEffect(new MobEffectInstance(MobEffects.SPEED, NIGHT_BUFF_DURATION_TICKS, 0));
+            player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, NIGHT_BUFF_DURATION_TICKS, 0));
+        }
     }
 }

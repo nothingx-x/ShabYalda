@@ -28,6 +28,7 @@ public class GreetingListener implements ServerPlayerEvents.Join {
         }
 
         player.sendSystemMessage(Component.literal("Yalda Mobarak!"));
+
         if (server.isRunning()) {
             data.setGreeted(true);
         }

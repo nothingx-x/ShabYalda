@@ -22,7 +22,6 @@ public class Kado implements Builder<YaldaItemFabric> {
             properties.component(YaldaComponents.ITEM_INTERNAL_NAME, existing.getInternalName());
             properties.component(DataComponents.CUSTOM_NAME, Component.literal(existing.getDisplayName()));
             properties.setId(((YaldaItemFabric) existing).itemKey());
-            properties.food(new FoodProperties.Builder().build());
 
             Item newItem = new Item(properties);
 

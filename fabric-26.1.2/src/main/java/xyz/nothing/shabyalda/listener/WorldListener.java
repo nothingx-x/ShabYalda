@@ -21,8 +21,6 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicLong;
 
 public class WorldListener implements ServerTickEvents.EndTick, ServerLifecycleEvents.ServerStopping {
-    private final static Logger LOGGER = LoggerFactory.getLogger(ShabYalda.MOD_ID);
-
     private final Duration worldCheckCooldown = Duration.ofSeconds(4);
     private final AtomicLong lastWorldCheck = new AtomicLong(System.currentTimeMillis());
     private final AtomicBoolean rainApplied = new AtomicBoolean(false);
@@ -45,6 +43,7 @@ public class WorldListener implements ServerTickEvents.EndTick, ServerLifecycleE
 
         if (isNight) {
             if (!overworld.getWeatherData().isRaining() && !rainApplied.get()) {
+                overworld.getWeatherData().setClearWeatherTime(0);
                 overworld.getWeatherData().setRainTime((int) remainingUntilNightEnds);
                 overworld.getWeatherData().setRaining(true);
                 rainApplied.set(true);

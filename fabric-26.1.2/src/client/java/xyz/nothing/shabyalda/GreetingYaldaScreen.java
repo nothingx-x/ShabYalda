@@ -6,7 +6,7 @@ import net.minecraft.client.gui.components.MultiLineTextWidget;
 import net.minecraft.client.gui.components.toasts.SystemToast;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
-import xyz.nothing.shabyalda.core.Greeting;
+import xyz.nothing.shabyalda.core.constant.Constants;
 
 public class GreetingYaldaScreen extends Screen {
     protected GreetingYaldaScreen(Component title) {
@@ -19,7 +19,7 @@ public class GreetingYaldaScreen extends Screen {
         MultiLineTextWidget multiLineTextWidget = new MultiLineTextWidget(
                 0,
                 0,
-                Component.literal(Greeting.TEXT),
+                Component.literal(Constants.GREETING),
                 this.font).setCentered(true);
         multiLineTextWidget.setPosition(
                 (this.width - multiLineTextWidget.getWidth()) / 2,

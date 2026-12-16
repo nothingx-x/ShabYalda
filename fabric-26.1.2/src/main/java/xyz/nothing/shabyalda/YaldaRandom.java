@@ -6,11 +6,12 @@ import net.minecraft.world.item.Item;
 import xyz.nothing.shabyalda.core.YaldaItemRegistry;
 import xyz.nothing.shabyalda.item.YaldaItemFabric;
 
+import java.security.SecureRandom;
 import java.util.Random;
 import java.util.Set;
 
 public class YaldaRandom {
-    private final Random random = new Random();
+    private final SecureRandom random = new SecureRandom();
     private final YaldaItemRegistry<YaldaItemFabric> registry;
 
     public YaldaRandom(YaldaItemRegistry<YaldaItemFabric> registry) {

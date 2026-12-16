@@ -3,7 +3,6 @@ package xyz.nothing.shabyalda.item.builtin.quran;
 
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.chat.Component;
-import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import xyz.nothing.shabyalda.YaldaComponents;
 import xyz.nothing.shabyalda.core.Builder;
@@ -15,6 +14,7 @@ public class Quran implements Builder<YaldaItemFabric> {
     public YaldaItemFabric build() {
         YaldaItemFabric item = new YaldaItemFabricImpl("quran");
         item.setDisplayName("§cQuran");
+        item.addMechanic(new QuranUseMechanic());
         item.setDelegateConstructor(existing -> {
             Item.Properties properties = new Item.Properties();
 
@@ -22,7 +22,6 @@ public class Quran implements Builder<YaldaItemFabric> {
             properties.component(YaldaComponents.ITEM_INTERNAL_NAME, existing.getInternalName());
             properties.component(DataComponents.CUSTOM_NAME, Component.literal(existing.getDisplayName()));
             properties.setId(((YaldaItemFabric) existing).itemKey());
-            properties.food(new FoodProperties.Builder().build());
 
             Item newItem = new Item(properties);
 

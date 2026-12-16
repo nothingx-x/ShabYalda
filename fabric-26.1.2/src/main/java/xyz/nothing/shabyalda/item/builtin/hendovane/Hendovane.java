@@ -15,6 +15,7 @@ public class Hendovane implements Builder<YaldaItemFabric> {
     public YaldaItemFabric build() {
         YaldaItemFabric item = new YaldaItemFabricImpl("hendovane");
         item.setDisplayName("§cHendovane");
+        item.addMechanic(new HendovaneEatMechanic());
         item.setDelegateConstructor(existing -> {
             Item.Properties properties = new Item.Properties();
 
@@ -22,7 +23,7 @@ public class Hendovane implements Builder<YaldaItemFabric> {
             properties.component(YaldaComponents.ITEM_INTERNAL_NAME, existing.getInternalName());
             properties.component(DataComponents.CUSTOM_NAME, Component.literal(existing.getDisplayName()));
             properties.setId(((YaldaItemFabric) existing).itemKey());
-            properties.food(new FoodProperties.Builder().build());
+            properties.food(new FoodProperties.Builder().nutrition(2).saturationModifier(0.1F).build());
 
             Item newItem = new Item(properties);
 

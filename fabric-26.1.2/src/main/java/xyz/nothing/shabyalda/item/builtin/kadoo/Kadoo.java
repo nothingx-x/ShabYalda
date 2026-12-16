@@ -21,8 +21,8 @@ public class Kadoo implements Builder<YaldaItemFabric> {
             properties.stacksTo(existing.getMaxStackSize());
             properties.component(YaldaComponents.ITEM_INTERNAL_NAME, existing.getInternalName());
             properties.component(DataComponents.CUSTOM_NAME, Component.literal(existing.getDisplayName()));
+            properties.food(new FoodProperties.Builder().nutrition(2).saturationModifier(0.2F).build());
             properties.setId(((YaldaItemFabric) existing).itemKey());
-            properties.food(new FoodProperties.Builder().build());
 
             Item newItem = new Item(properties);
 

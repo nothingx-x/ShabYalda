@@ -4,10 +4,35 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Move random item logic to YaldaRandom">
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Add a class and folder for each item and register it">
+      <change afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/shabyalda/core/constant/Constants.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/icon.png" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/icon.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/textures/item/anar.png" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/textures/item/anar.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/items/kadoo-banafsh.json" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/items/kado-banafsh.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/models/item/kadoo-banafsh.json" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/models/item/kado-banafsh.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/textures/item/kado.png" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/textures/item/kado.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/textures/item/kadoo-banafsh.png" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/textures/item/kado-banafsh.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/textures/item/kadoo.png" beforeDir="false" afterPath="$PROJECT_DIR$/common-26.1.2/src/main/resources/assets/shab-yalda/textures/item/kadoo.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/shabyalda/core/Greeting.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/client/java/xyz/nothing/shabyalda/GreetingYaldaScreen.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/client/java/xyz/nothing/shabyalda/GreetingYaldaScreen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/ShabYalda.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaRandom.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/YaldaRandom.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/anar/Anar.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/anar/Anar.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/anar/AnarEatMechanic.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/anar/AnarEatMechanic.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/badoom/Badoom.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/badoom/Badoom.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/chips_pack/ChipsPack.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/chips_pack/ChipsPack.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/chips_slice/ChipsSlice.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/chips_slice/ChipsSlice.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/divan_hafez/DivanHafez.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/divan_hafez/DivanHafez.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/fandoogh/Fandoogh.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/fandoogh/Fandoogh.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/gerdoo/Gerdoo.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/gerdoo/Gerdoo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/hendovane/Hendovane.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/hendovane/Hendovane.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kado/Kado.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kado/Kado.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kadoo/Kadoo.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kadoo/Kadoo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kadoo_banafsh/KadooBanafsh.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/kado_banafsh/KadoBanafsh.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/peste/Peste.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/peste/Peste.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/quran/Quran.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/quran/Quran.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/tokhme/Tokhme.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/item/builtin/tokhme/Tokhme.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/listener/GreetingListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/listener/GreetingListener.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/listener/WorldListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/shabyalda/listener/WorldListener.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -454,10 +479,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl" />
-    <MESSAGE value="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl" />
-    <MESSAGE value="Add delegate constructor pattern and loottable to mobs" />
-    <MESSAGE value="Add delegate constructor pattern and loottable to mobs" />
     <MESSAGE value="Fix fabric loader version" />
     <MESSAGE value="Add neoforge version 26.1.2" />
     <MESSAGE value="Add neoforge version 26.1.2" />
@@ -479,7 +500,11 @@
     <MESSAGE value="Move GreetedPayload to common" />
     <MESSAGE value="Move random item logic to separate class" />
     <MESSAGE value="Move random item logic to separate class" />
-    <option name="LAST_COMMIT_MESSAGE" value="Move random item logic to separate class" />
+    <MESSAGE value="Add all new item textures, item models" />
+    <MESSAGE value="Add a class for each items. register them in main class" />
+    <MESSAGE value="Add a class and folder for each item and register it" />
+    <MESSAGE value="Add a class and folder for each item and register it" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add a class and folder for each item and register it" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

@@ -1,8 +1,8 @@
-package xyz.nothing.shabyalda.core;
+package xyz.nothing.shabyalda.core.constant;
 
 
-public class Greeting {
-    public static final String TEXT = """
+public class Constants {
+    public static final String GREETING = """
             به صد یلدا الهی زنده باشی / انار وسیب وانگورخورده باشی
             اگریلدای دیگرمن نباشم، تو باشی وتو باشی وتو باشی
             پیشاپیش یلدات مبارک
@@ -14,4 +14,8 @@ public class Greeting {
             Happy Yalda.
             Press Esc to close.
             """;
+
+    public static final String[] DIVAN_HAFEZ = {
+
+    };
 }
